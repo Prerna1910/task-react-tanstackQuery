@@ -1,0 +1,116 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@test.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "John Smith",
+      "email": "john.smith@test.com",
+      "password": "password123",
+      "role": "candidate"
+    },
+    {
+      "id": "3",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@test.com",
+      "password": "password123",
+      "role": "candidate"
+    },
+    {
+      "id": "4",
+      "name": "Michael Brown",
+      "email": "michael.brown@test.com",
+      "password": "password123",
+      "role": "candidate"
+    },
+    {
+      "id": "5",
+      "name": "Emily Davis",
+      "email": "emily.davis@test.com",
+      "password": "password123",
+      "role": "candidate"
+    },
+    {
+      "id": "6",
+      "name": "David Wilson",
+      "email": "david.wilson@test.com",
+      "password": "password123",
+      "role": "candidate"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "c217",
+      "title": "Frontend dev",
+      "description": "html css js, responsive design",
+      "daysRemaining": 23
+    },
+    {
+      "id": "776b",
+      "title": "Node JS ",
+      "description": "Javascript , Express framework ",
+      "daysRemaining": 23
+    },
+    {
+      "id": "9835",
+      "title": "QA",
+      "description": "Manual testing",
+      "daysRemaining": 1
+    },
+    {
+      "id": "114b",
+      "title": "Project manager",
+      "description": "communication skills",
+      "daysRemaining": 1
+    },
+    {
+      "id": "5978",
+      "title": "New job",
+      "description": "Job descc",
+      "daysRemaining": 1
+    }
+  ],
+  "applications": [
+    {
+      "id": "35ef",
+      "jobId": "c217",
+      "candidateId": "5",
+      "appliedDate": "2026-02-22T09:51:25.504Z"
+    },
+    {
+      "id": "fb4f",
+      "jobId": "776b",
+      "candidateId": "2",
+      "appliedDate": "2026-02-22T10:11:46.596Z"
+    },
+    {
+      "id": "268c",
+      "jobId": "c217",
+      "candidateId": "2",
+      "appliedDate": "2026-02-22T10:13:27.389Z"
+    },
+    {
+      "id": "b59c",
+      "jobId": "9835",
+      "candidateId": "3",
+      "appliedDate": "2026-02-22T14:08:45.959Z"
+    },
+    {
+      "id": "9a4c",
+      "jobId": "9835",
+      "candidateId": "3",
+      "appliedDate": "2026-02-22T14:09:00.639Z"
+    },
+    {
+      "id": "c6dc",
+      "jobId": "9835",
+      "candidateId": "3",
+      "appliedDate": "2026-02-22T14:09:04.556Z"
+    }
+  ]
+}
